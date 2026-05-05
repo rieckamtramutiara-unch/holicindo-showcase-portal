@@ -1,0 +1,13 @@
+{
+  "name": "holicindo-showcase-portal",
+  "version": "1.0.0",
+  "description": "Simple B2B showcase portal for Holicindo technical recruitment test.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --watch --no-warnings src/server.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
